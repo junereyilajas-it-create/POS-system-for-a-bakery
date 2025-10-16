@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Receipt — Mahinay's Bakery</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/receipt.css"/>
+</head>
+<body>
+  <div class="rec" role="document" style="margin:40px auto">
+    <div class="title">Transaction Receipt<br><small style="font-weight:400">Mahinay's Bakery</small></div>
+    <div id="itemList" class="list" aria-live="polite"></div>
+    <div class="total">
+      <div style="display:flex;justify-content:space-between"><div>Total:</div><div id="total">₱0.00</div></div>
+      <div style="display:flex;justify-content:space-between;margin-top:6px"><div>Amount received:</div><div id="received">₱0.00</div></div>
+      <div style="display:flex;justify-content:space-between;margin-top:6px"><div>Change:</div><div id="change">₱0.00</div></div>
+    </div>
+    <button id="newOrder" class="take">Take New Order</button>
+  </div>
+
+  <script src="js/receipt.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+.rec {
+  background: #fff;
+  border-radius: 12px;
+  padding: 26px;
+  width: 420px;
+  border: 1px solid #d9d9d9;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+  text-align: center;
+}
+.title {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.list {
+  text-align: left;
+  margin: 14px 0;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+.total {
+  border-top: 1px dashed #ccc;
+  padding-top: 10px;
+  margin-top: 10px;
+  font-weight: 700;
+}
+.take {
+  margin-top: 18px;
+  background: #3fb56d;
+  color: #fff;
+  padding: 12px;
+  border-radius: 26px;
+  border: 0;
+  width: 100%;
+  cursor: pointer;
+  font-weight: 700;
+}

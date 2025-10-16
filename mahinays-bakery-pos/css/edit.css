@@ -1,0 +1,75 @@
+:root { --green: #3fb56d; --muted: #f2f2f2 }
+
+.edit-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: rgba(0,0,0,0.06);
+}
+.modal {
+  background: #fff;
+  width: 560px;
+  border-radius: 10px;
+  padding: 22px;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+h2 {
+  text-align: center;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+.list {
+  max-height: 320px;
+  overflow: auto;
+  margin-top: 12px;
+  padding-right: 6px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed #eee;
+}
+.qtyCtrl {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.btn-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--green);
+  color: #fff;
+  cursor: pointer;
+}
+.del {
+  background: #ff4d4d;
+  border: 0;
+  color: #fff;
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.confirm {
+  margin-top: 18px;
+  background: var(--green);
+  color: #fff;
+  padding: 12px;
+  border-radius: 28px;
+  border: 0;
+  width: 100%;
+  font-weight: 700;
+}
+.back {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 8px;
+}

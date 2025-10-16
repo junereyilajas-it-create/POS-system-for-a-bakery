@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mahinay's Bakery — POS</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/main.css"/>
+</head>
+<body>
+  <header class="header"><div class="brand">Mahinay's Bakery</div></header>
+
+  <div class="container">
+    <aside class="leftNav" aria-hidden="true">
+      <div style="font-weight:700;margin-bottom:10px">Mahinay's Bakery</div>
+      <a class="menuBtn" href="#">Menu</a>
+      <div style="margin-top:20px;font-size:13px;color:#777">Cashier</div>
+      <button id="logout" style="margin-top:16px;border-radius:8px;padding:8px;border:1px solid #cfc;color:var(--green);background:#fff;cursor:pointer">Logout</button>
+    </aside>
+
+    <main class="content" role="main">
+      <div class="search">
+        <input id="productSearch" placeholder="Search Product Here." />
+      </div>
+
+      <div class="categories" aria-hidden="true">
+        <button class="cat">All<br><small>34 items</small></button>
+        <button class="cat">Bread<br><small>15 items</small></button>
+        <button class="cat">Cake<br><small>7 items</small></button>
+        <button class="cat">Cookies<br><small>6 items</small></button>
+        <button class="cat">Drinks<br><small>7 items</small></button>
+      </div>
+
+      <section class="grid" id="productsGrid" aria-live="polite"></section>
+    </main>
+
+    <aside class="orderPanel" aria-label="Order summary">
+      <div class="orderTitle">Order</div>
+      <div class="orderList" id="orderList">
+        <div class="empty">No Order</div>
+      </div>
+
+      <button id="editOrder" class="editBtn">Edit Order</button>
+      <button id="deleteAll" style="margin-top:8px;background:#e74c3c;color:#fff;border:0;padding:8px;border-radius:10px;width:100%">Delete all</button>
+
+      <div style="margin-top:18px;border-radius:12px;padding:12px;background:var(--card);margin-bottom:8px">
+        <div style="font-weight:700;margin-bottom:6px">Payment</div>
+        <div>Total Amount <span id="totalAmount" style="float:right">₱0.00</span></div>
+        <div style="margin-top:8px">Amount Received <input id="amtReceived" type="number" value="" placeholder="₱0.00" style="float:right;padding:4px;border-radius:6px;border:1px solid #ddd;width:110px"/></div>
+        <div style="margin-top:8px">Change <span id="changeAmt" style="float:right">₱0.00</span></div>
+      </div>
+
+      <button id="confirmOrder" class="confirmBtn">Confirm Order</button>
+    </aside>
+  </div>
+
+  <footer>
+    <small style="color:#777">Mahinay's Bakery POS prototype</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
